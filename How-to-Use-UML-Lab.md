@@ -43,5 +43,9 @@ The dashboard is where our users can manage all of the UML diagrams they have cr
 
 ## User Generations
 
-The bottom part contains all of the UML diagrams a user has made. Each card holds the name of the diagram, the description, and its image. If a user has saved their diagram without an associated image (such as if the UML code is invalid), a placeholder image is instead shown.
-![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/User Generations.png) 
+The bottom part contains all of the UML diagrams a user has made. Each card holds the name of the diagram, the description, its image, and the associated actions a user can perform on it. If a user has saved their diagram without an associated image (such as if the UML code is invalid), a placeholder image is instead shown.
+![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/User-Generations.png) 
+
+
+
+
