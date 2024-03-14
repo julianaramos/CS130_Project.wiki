@@ -11,10 +11,10 @@ You should now have a local version of the repository.
 
 For security reasons we did not include the id and keys of our own AI.], so in order to with the OpenAI Assistants create a new file called `.env` located in the `/server` directory and add the following.
 
-`OPENAI_API_KEY=<Your OpenAI Key>  
+```OPENAI_API_KEY=<Your OpenAI Key>  
 CODE_GENERATOR_ASSISTANT_ID=<Your generator assistant key>  
 CODE_EXAMINER_ASSISTANT_ID=<Your examiner assistant key>  
-`
+```
 
 
 
