@@ -46,6 +46,16 @@ The dashboard is where our users can manage all of the UML diagrams they have cr
 The bottom part contains all of the UML diagrams a user has made. Each card holds the name of the diagram, the description, its image, and the associated actions a user can perform on it. If a user has saved their diagram without an associated image (such as if the UML code is invalid), a placeholder image is instead shown.
 ![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/User-Generations.png) 
 
+Clicking on the edit will bring the user to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/Query_Page with the associated code and image loaded in so that the user can edit their design.
+
+Clicking on the download button will download a textfile of the UML code.
+![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/Downloaded.png)  
+![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/Textfile.png)  
+
+Clicking on the delete button will permanently delete the user's UML diagram, additionally removing it from the diagram gallery of the [Homepage](https://github.com/julianaramos/CS130_Project/wiki/Home_Page if the diagram was public.
+
+
+
 
 
 
