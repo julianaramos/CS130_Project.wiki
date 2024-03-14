@@ -3,6 +3,6 @@ Welcome to the UML Lab wiki!
 
 This wiki provides the following information:
 
-1. How to Install and Deploy the App Locally
-2. How to Use UML Lab
-3. How UML Diagram Generation Works
+- [How to Install and Deploy the App Locally](https://github.com/julianaramos/CS130_Project/wiki/How-to-Install-and-Deploy-the-App-Locally)
+- [How to Use UML Lab](https://github.com/julianaramos/CS130_Project/wiki/How-to-Use-UML-Lab)
+- [How UML Diagram Generation Works](https://github.com/julianaramos/CS130_Project/wiki/How-UML-Diagram-Generation-Works)
