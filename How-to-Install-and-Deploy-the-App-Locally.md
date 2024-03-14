@@ -9,6 +9,8 @@
 
 You should now have a local version of the repository.
 
+***
+
 For security reasons we did not include the id and keys of our own AI.], so in order to with the OpenAI Assistants create a new file called `.env` located in the `/server` directory and add the following.
 
 ```
