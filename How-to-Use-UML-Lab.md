@@ -36,3 +36,12 @@ Now we can head up to the idea bar.
 Here you can enter an idea for a UML diagram you would like to create.
 ![Populated Idea Bar](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Idea_Bar.png)  
 Hitting enter after entering an idea will take you to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/Query_Page), where the idea will be used to generate UML code and an associated diagram.
+
+# User Dashboard
+The dashboard is where our users can manage all of the UML diagrams they have created.
+![Dashboard](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/Dashboard.png) 
+
+## User Generations
+
+The bottom part contains all of the UML diagrams a user has made. Each card holds the name of the diagram, the description, and its image. If a user has saved their diagram without an associated image (such as if the UML code is invalid), a placeholder image is instead shown.
+![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/User Generations.png) 
