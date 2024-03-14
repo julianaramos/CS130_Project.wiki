@@ -11,11 +11,7 @@ To clone the repository
 To install dependencies
 1. Open a terminal instance
 2. Navigate to the root directory
-3. Run the command `npm install` to install all root level dependencies
-4. Navigate to the `/server` directory
-5. Run the command `npm install` to install all server level dependencies
-6. Navigate to the `/client` directory
-7. Run the command `npm install` to install all client level dependencies
+3. Run the command npm run install-dependencies
   
 To add AI functionality  
 For security reasons we did not include the id and keys of our own AI, so in order to with the OpenAI Assistants create a new file called `.env` located in the `/server` directory and add the following.
