@@ -1,0 +1,35 @@
+# Starting Out
+When you load the app for the first time, you will always start at the Home page.  
+<add image of home page>
+
+***
+
+The top part of the page is called the navigation bar (navbar). It is visible on every page of the app.  
+<add image of navbar>
+On the left side you can see the UML Lab logo. Clicking it will always return you to the Home page.  
+On the right side you can see options to [sign up or log in](https://github.com/julianaramos/CS130_Project/wiki/Signup-and-Logging-In). Clicking these will take you to their respective pages.
+
+***
+
+At the very bottom of the page is a gallery where you can see UML diagrams made by others.  
+<add image of gallery>
+Clicking on any of the diagrams in the gallery will take you to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/Query_Page), where a copy of the diagram will be loaded for you to play around with. If you are signed in, you can save this copy to your account.
+
+***
+
+Right above the gallery is the filter bar.  
+<add image of closed filter bar>
+Clicking on it will open it up, revealing some filter options.  
+<add image of open filter menu>
+You can select which types of UML diagrams you want to see in the gallery, and click "Apply" for it to take effect.  
+<add image of boxes checked and new gallery>
+You can also search diagrams by name.  
+<add image of diagram search>
+Clicking "Reset" will recheck any unchecked boxes and clear the search bar.  
+
+***
+
+Now we can head back up to the prompt bar.  
+Here you can enter an idea for a UML diagram you would like to create.
+<add image of populated prompt bar>
+Hitting enter after entering a prompt will take you to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/Query_Page), where the prompt will be used to generate UML code and an associated diagram.
