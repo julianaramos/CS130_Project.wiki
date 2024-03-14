@@ -52,7 +52,7 @@ Clicking on the download button will download a textfile of the UML code.
 ![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/Downloaded.png)  
 ![User Generations](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/Textfile.png)  
 
-Clicking on the delete button will permanently delete the user's UML diagram, additionally removing it from the diagram gallery of the [Homepage](https://github.com/julianaramos/CS130_Project/wiki/Home_Page if the diagram was public.
+Clicking on the delete button will permanently delete the user's UML diagram, additionally removing it from the diagram gallery of the [Home page](https://github.com/julianaramos/CS130_Project/wiki/Home-Page if the diagram was public.
 
 
 
