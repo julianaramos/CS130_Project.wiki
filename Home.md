@@ -1,5 +1,5 @@
 Welcome to the UML Lab wiki!
-![UML Lab logo](https://github.com/julianaramos/CS130_Project/blob/main/UML_Lab_logo.png)
+![UML Lab logo](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Home/UML_Lab_logo.png)
 
 This wiki provides the following information:
 
