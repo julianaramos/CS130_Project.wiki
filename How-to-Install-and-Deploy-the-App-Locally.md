@@ -1,4 +1,5 @@
 # Installation
+To clone the repository
 1. Navigate to the repository homepage at https://github.com/julianaramos/CS130_Project
 2. Click the green code drop down menu located at the top of the page 
 ![image](https://github.com/julianaramos/CS130_Project/assets/99143374/c0aa9816-0990-4cda-a5dd-eb8aae3922ad)
@@ -7,10 +8,16 @@
 4. Using the terminal of your choice, navigate to the directory where the project should be cloned
 5. Run the command `git clone <paste repository name>`
 
-You should now have a local version of the repository.
+To install dependencies
+1. Open a terminal instance
+2. Navigate to the root directory
+3. Run the command `npm install` to install all root level dependencies
+4. Navigate to the `/server` directory
+5. Run the command `npm install` to install all server level dependencies
+6. Navigate to the `/client` directory
+7. Run the command `npm install` to install all client level dependencies
 
-***
-
+To add AI functionality  
 For security reasons we did not include the id and keys of our own AI, so in order to with the OpenAI Assistants create a new file called `.env` located in the `/server` directory and add the following.
 
 ```
@@ -20,6 +27,8 @@ CODE_EXAMINER_ASSISTANT_ID=<Your examiner assistant key>
 ```
 
 # Deployment
+
+To use our app
 1. Open a new terminal instance
 2. Navigate to the `/server` directory
 3. Run the command `npm run start` to start the backend server
