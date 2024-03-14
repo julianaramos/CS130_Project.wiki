@@ -7,7 +7,7 @@ To clone the repository
 ![image](https://github.com/julianaramos/CS130_Project/assets/99143374/463d6102-b0f4-4f9f-9564-16dd053694d0)
 4. Using the terminal of your choice, navigate to the directory where the project should be cloned
 5. Run the command `git clone <paste repository name>`
-
+  
 To install dependencies
 1. Open a terminal instance
 2. Navigate to the root directory
@@ -16,7 +16,7 @@ To install dependencies
 5. Run the command `npm install` to install all server level dependencies
 6. Navigate to the `/client` directory
 7. Run the command `npm install` to install all client level dependencies
-
+  
 To add AI functionality  
 For security reasons we did not include the id and keys of our own AI, so in order to with the OpenAI Assistants create a new file called `.env` located in the `/server` directory and add the following.
 
