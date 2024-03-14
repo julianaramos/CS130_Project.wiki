@@ -35,4 +35,5 @@ To use our app
 4. Open a new terminal instance
 5. Navigate to the `/client` directory
 6. Run the command `npm run start` to start the frontend server
-7. This should open a tab in your browser with the url `localhost:3000` containing the home page of our project.
+7. This should open a tab in your browser with the url `localhost:3000` containing the home page of our project.  
+![Home Page](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Home_Page.png)  
