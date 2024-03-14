@@ -1,35 +1,38 @@
 # Home Page
 When you load the app for the first time, you will always start at the Home page.  
-<add image of home page>
+![Home Page](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Home_Page.png)  
 
 ## Navigation Bar
 
 The top part of the page is called the navigation bar (navbar). It is visible on every page of the app.  
-<add image of navbar>
+![Navigation Bar](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Navigation_Bar.png)  
 On the left side you can see the UML Lab logo. Clicking it will always return you to the Home page.  
 On the right side you can see options to [sign up or log in](https://github.com/julianaramos/CS130_Project/wiki/Signup-and-Logging-In). Clicking these will take you to their respective pages.
 
 ## Diagram Gallery
 
 At the very bottom of the page is a gallery where you can see UML diagrams made by others.  
-<add image of gallery>
+![Gallery](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Gallery.png)  
 Clicking on any of the diagrams in the gallery will take you to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/Query_Page), where a copy of the diagram will be loaded for you to play around with. If you are signed in, you can save this copy to your account.
 
 ## Filter Bar
 
 Right above the gallery is the filter bar.  
-<add image of closed filter bar>
-Clicking on it will open it up, revealing some filter options.  
-<add image of open filter menu>
+![Filter Closed](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Filter_Closed.png)   
+
+Clicking on it will open it up, revealing some filter options. 
+![Filter Opened](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Filter_Opened.png)  
+
 You can select which types of UML diagrams you want to see in the gallery, and click "Apply" for it to take effect.  
-<add image of boxes checked and new gallery>
+![Filter Used](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Filter_Used.png)  
+
 You can also search diagrams by name.  
-<add image of diagram search>
+![Diagram Search](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Search_Bar_Utilized.png)  
 Clicking "Reset" will recheck any unchecked boxes and clear the search bar.  
 
 ## Idea Bar
 
 Now we can head up to the idea bar.  
 Here you can enter an idea for a UML diagram you would like to create.
-<add image of populated prompt bar>
+![Populated Idea Bar](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Idea_Bar.png)  
 Hitting enter after entering an idea will take you to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/Query_Page), where the idea will be used to generate UML code and an associated diagram.
