@@ -37,6 +37,52 @@ Here you can enter an idea for a UML diagram you would like to create.
 ![Populated Idea Bar](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/How-to-Use-UML-Lab/Idea_Bar.png)  
 Hitting enter after entering an idea will take you to the [Query page](https://github.com/julianaramos/CS130_Project/wiki/How-to-Use-UML-Lab#query-page), where the idea will be used to generate UML code and an associated diagram.
 
+# Query Page
+The query page is where UML diagram creation and visualization happens.  
+![Query Page](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Query_Page.png)  
+
+## Navigation Bar
+This page features its own nav bar.  
+![Query Page Navigation Bar](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Navigation_Bar.png)  
+
+You can set the name of the UML diagram by clicking and entering text in the name box.  
+![Name Box](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Name.png)  
+
+Clicking the description box will allow you to set the description of the diagram.  
+![Description Box](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Description.png)  
+
+To the right of that, you can select wither public or private as the diagram's privacy setting.  
+![Privacy Box](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Privacy.png)  
+If the diagram is set to public, it will be visible to others on the app. Otherwise it will only be visible to you on your [dashboard](https://github.com/julianaramos/CS130_Project/wiki/How-to-Use-UML-Lab#user-dashboard).  
+
+Finally, you can save your diagram by clicking save.  
+![Save Box](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Save.png)  
+
+## Prompts
+At the bottom of the page, you can leverage AI to generate diagrams by entering a prompt.  
+![Prompt](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Prompt.png)  
+
+After hitting submit, the left side of the screen will load with the generated UML code in PlantUML syntax.  
+![Generated](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Generated.png)  
+The right side of the screen will load with the visualization of the generated diagram from the PlantUML server.  
+
+## Altering Code
+You can edit the code manually on the left. Any invalid syntax will yield an error on the right diagram.  
+![Invalid Code](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Invalid.png)  
+
+You can also leverage AI to modify already existing code by entering a prompt while there is code on the left.  
+![Modify Before](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Modify_Before.png)  
+
+Hitting submit will yield the new code.  
+![Modify After](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Modify_After.png)  
+
+## Queries
+Back to the bottom of the screen, if you switch the mode to query, you can ask AI questions about the code.  
+![Query](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Query.png)  
+
+The response of the AI will be visible on the left side of the screen with the code.  
+![Query Response](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Query/Query_Response.png)  
+
 # User Dashboard
 The dashboard is where our users can manage all of the UML diagrams they have created.
 ![Dashboard](https://github.com/julianaramos/CS130_Project/blob/main/wiki_images/Dashboard/Dashboard.png) 
