@@ -33,6 +33,26 @@ The first line is the main instruction, with the next 5 lines identifying the ty
 The final lines instructs the assistant to format the code in a particular way for easy visualization in the editor, as well as a request to try to generate valid code even when the user makes odd requests.  
 
 ### Prompt  
+The prompt is what the assistant is sent for every user request. The user's prompt is inserted into this prompt of a particular format for consistant results.  
 
+This assistant can be prompted in two ways.  
+
+If there is no UML code currently in the editor:
+```
+Generate PlantUML code according to the following prompt:
+<prompt>
+```
+
+If there *is* UML code currently in the editor:
+```
+const code_prompt = uml_code ?
+Here is my current code:
+<UML code>
+
+Make changes to the PlantUML code according to the following prompt:
+<prompt>
+```
+
+In the above prompts, <UML code> would be replaced with current UML code in the editor and <prompt> would be replaced with the prompt typed in by the user.  
 
 ## UML Interpreter
